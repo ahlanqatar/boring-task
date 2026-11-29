@@ -1,0 +1,30 @@
+# Neurivion Technologies — Multimodal Field AI Model Catalog
+project: "Neurivion Boring Business AI"
+verticals:
+  - commercial_cleaning
+  - tree_removal
+  - waste_management
+  - landscaping
+
+models:
+  voice_to_action:
+    local_model: "openai/whisper-large-v3-turbo"
+    cloud_fast_api: "whisper-large-v3-turbo" # via Groq
+    purpose: "On-site hands-free voice logging in noisy outdoor environments"
+
+  computer_vision_quoting:
+    open_vocab_detector: "IDEA-Research/grounding-dino-base"
+    segmentation_mask: "facebook/sam2.1-hiera-small"
+    multimodal_vlm: "Qwen/Qwen2.5-VL-7B-Instruct"
+    cloud_vlm: "gemini-2.5-flash"
+    purpose: "Detect fallen trees, debris piles, dumpsters, and floor area; estimate volume & complexity"
+
+  rag_knowledge:
+    embedding_model: "BAAI/bge-small-en-v1.5"
+    vector_db: "chromadb"
+    purpose: "Retrieve exact company pricing tiers, SOPs, and local disposal regulations"
+
+  autonomous_agent:
+    local_llm: "Qwen/Qwen2.5-14B-Instruct"
+    cloud_llm: "llama-3.3-70b-versatile"
+    purpose: "Tool calling for quoting, route optimization, CRM updates, and invoice generation"
